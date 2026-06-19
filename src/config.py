@@ -7,7 +7,7 @@ from typing import List
 load_dotenv()
 
 # Explicit verification check
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+AI_API_KEY = os.getenv("AI_API_KEY") or os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")
 
 class BiasAnalysis(BaseModel):
     bias_rating: str = Field(description="Rating of political or systemic bias: Left, Lean Left, Center, Lean Right, Right, or N/A.")

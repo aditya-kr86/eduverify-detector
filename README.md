@@ -1,13 +1,13 @@
-# 🛡️ EduVerify Pro: Advanced Misinformation Analysis Engine
+# 🛡️ EduVerify : Fake News Detector for Students
 
-EduVerify Pro is an advanced, production-ready media literacy application built for students. Utilizing **Streamlit** for a high-performance analytical dashboard and the **Google Gemini API** with **Structured JSON Schema Outputs**, the system evaluates news articles, URLs, and image screenshots to detect logical fallacies, systemic biases, and generate objective summaries.
+EduVerify is an advanced, production-ready media literacy application built for students. Utilizing **Streamlit** for a high-performance analytical dashboard and the **AI API** with **Structured JSON Schema Outputs**, the system evaluates news articles, URLs, and image screenshots to detect logical fallacies, systemic biases, and generate objective summaries.
 
 ---
 
 ## 🚀 Key Features
 
 * **Multi-Module Architecture:** Complete separation of concerns across web scraping, image processing, AI orchestration, and interface layout layers.
-* **Structured AI Validation:** Uses Pydantic data schemas forced onto the `gemini-2.5-flash` engine to guarantee perfectly predictable, non-breaking JSON responses.
+* **Structured AI Validation:** Uses Pydantic data schemas forced onto the AI engine to guarantee perfectly predictable, non-breaking JSON responses.
 * **Multimodal Ingestion Pipeline:** Accepts links (auto-scraping core text via `BeautifulSoup`), raw copy-pasted blocks, or direct screenshots of unverified social media posts.
 * **Built-in Media Literacy Education:** Provides students with contextual, actionable structural explanations on *how* to spot rhetorical manipulation tactics in the future.
 * **Secure Environment Configuration:** Safeguards secrets natively using isolated `.env` infrastructure components.
@@ -26,7 +26,7 @@ eduverify-detector/
 └── src/                   # Core Analytical Package modules
     ├── __init__.py        # Packages initializer exposure
     ├── config.py          # Pydantic JSON structure maps and environment loading
-    ├── gemini_engine.py   # Google GenAI model interfaces and configurations
+    ├── ai_engine.py       # AI model interfaces and configurations
     ├── scraper.py         # Resilient boilerplate HTML body extraction engine
     └── ocr_processor.py   # PIL multi-format screenshot buffer cleaners
 
@@ -61,10 +61,10 @@ pip install -r requirements.txt
 
 ### 4. Configure Environment Variables
 
-Create a file named `.env` in the root folder of your project workspace and mount your Gemini API credentials:
+Create a file named `.env` in the root folder of your project workspace and mount your AI API credentials:
 
 ```env
-GEMINI_API_KEY=AIzaSyYourActualGoogleGeminiAPIKeyHere
+AI_API_KEY=AIzaSyYourActualAIAPIKeyHere
 
 ```
 
